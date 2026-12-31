@@ -114,5 +114,5 @@ DESKTOP
 %{_datadir}/icons/hicolor/*/apps/t3code.png
 
 %changelog
-* Wed Dec 30 2026 Automation <actions@github.com> - 0.1.18-1
+* Thu Dec 31 2026 Automation <actions@github.com> - 0.1.18-1
 - Repackage upstream v0.1.18
